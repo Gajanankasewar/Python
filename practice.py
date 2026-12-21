@@ -2690,20 +2690,306 @@
 # d.sound()
 
 
-###abstract method example
-from abc import ABC, abstractmethod
-class Vehicle(ABC):
-    @abstractmethod
-    def start(self):
-        pass
+# ###abstract method example
+# from abc import ABC, abstractmethod
+# class Vehicle(ABC):
+#     @abstractmethod
+#     def start(self):
+#         pass
 
-class Car(Vehicle):
-    def start(self):
-        print("Car Starts")
+# class Car(Vehicle):
+#     def start(self):
+#         print("Car Starts")
 
-class Bike(Vehicle):
+# class Bike(Vehicle):
+#     def start(self):
+#         print("Bike Start")
+
+# c=Car()
+# c.start()
+
+# b=Bike()
+# b.start()
+
+
+
+# ###### Numpy ######
+# import numpy
+# arr=numpy.array([1,2,3,4,5,6])
+# print(arr)
+
+# #2nd way
+# import numpy as gk
+# arr=gk.array([50,60,70,80])
+# print(arr)
+
+# #print double of numbers in list using numpy
+# import numpy as np
+# arr=np.array([10,20,30,40])
+# result=arr*2
+# print(result)
+
+
+# #without numpy simple array list
+# numbers=[21,32,43,54,65]
+# result=[]
+# for number in numbers:
+#     result=number*2
+#     print(result)
+
+
+# #simple
+# import numpy as np
+# numbers=np.array([1,2,3,4,5])
+# print(numbers)
+# print(type(numbers))
+
+
+# #create a numpy array
+# import numpy as np
+# arr=np.array([5,10,15,20,25])
+# print(arr)
+# print(type(arr))
+
+# #create numpy arrays
+# #1-D array
+# import numpy as np
+# arr=np.array([1,2,3,4,5])
+# print(arr)
+
+# #2-D array
+# import numpy as np
+# numbers=np.array([[1,2,3,4],
+#                   [5,6,7,8]])
+
+# print(numbers)
+
+# #3-D array
+# import numpy as np
+# number=np.array([
+#     [[1,2],
+#      [3,4]],
+#      [[5,6],
+#       [7,8]]
+# ])
+# print(number)
+# print(number.ndim)
+
+
+# #3-d array
+# import numpy as np
+# number=np.array([
+#     [
+#         [10,20],
+#         [30,40]
+#     ],
+#     [
+#         [50,60],
+#         [70,80]
+#     ]
+# ])
+
+# print(number)
+# print(number.ndim)
+
+# #### 3-d array 
+# import numpy as np
+# arr=np.array([
+#     [
+#         [1,2,3],
+#         [4,5,6]
+#     ],
+#     [
+#         [7,8,9],
+#         [10,11,12]
+#     ]
+# ])
+
+# print(arr)
+# print(arr.ndim)
+
+
+# ##create array with 0 values
+# #np.zeros()
+# import numpy as np
+# arr=np.zeros(6)
+# print(arr)
+# print(type(arr))
+# print(arr.shape)
+# print(arr.size)
+# print(arr.dtype)
+
+
+# import numpy as np
+# arr=np.zeros([2,3])
+# print(arr)
+# print(arr.ndim)
+
+
+#### numpy programms ####
+# import numpy as np
+# x=np.array([3,5])
+# y=np.array([2,5])
+
+# print(x)
+# print(y)
+
+# print(np.greater(x,y))
+# print(np.less(x,y))
+# print(np.greater_equal(x,y))
+# print(np.less_equal(x,y))
+
+
+# import numpy as np
+# arr=np.array([11,22,33,44,55,66,77,88,99,10,11,12])
+# a=arr.reshape(4,3)
+# print(a)
+# print(a.ndim)
+
+# a=arr.reshape(2,2,3)
+# print(a)
+# print(a.ndim)
+
+# for x in arr:
+#     print(x)
+
+
+# import numpy as np
+# arr=np.array([[11,22,33,44,55,66],[77,88,99,10,11,12]])
+
+# #to print 2-d
+# for x in arr:
+#     for y in x:
+#         print(y)
+#         print(arr.ndim)
+
+
+# #to print 3-d
+# b=np.array([[[1,2,3],[1,2,3],[1,2,3]]])
+# for x in b:
+#     for g in x:
+#         print(g)
+#         print(b.ndim)
+
+
+# ###nditer
+# import numpy as np
+# a=np.array([[[1,2,3],[1,2,3],[1,2,3]]])
+
+# for i in np.nditer(a):
+#     print(i)
+
+# #search element
+# import numpy as np
+# a=np.array([1,2,3,4,5,4,4])
+# n=np.where(a==4)
+# print(n)
+
+# import numpy as np
+# a=np.array([1,2,3,4,5,6,7,8])
+# x=np.where(a%2==0)
+# print(x)
+
+# print(np.sort(a))
+
+
+# class Car():
+#     def __init__(self):
+#         self.color="black"
+#         self.brand="Toyota"
+#         print("Car color is : ",self.color)
+#         print("Car brand is: ",self.brand)
+
+# c1=Car()
+
+    
+# class Car():
+#     brand="Toyota"
+#     color="Red"
+
+# c1=Car()
+# print(c1.brand)
+# print(c1.color)
+
+# class Mobile():
+#     def __init__(self):
+#         print("Mobile object created")
+# m1=Mobile()
+
+# ##constructor
+# class Laptop():
+#     def __init__(self):
+#         self.brand="Lenovo"
+#         self.price="50000"
+        
+# l1=Laptop()
+# print(l1.brand)
+# print(l1.price)
+
+# print(" ")
+
+# class Mobile():
+#     def __init__(self):
+#         self.brand="Samsung"
+#         self.Price=20000
+
+#     def display_mb(self):
+#         print("Brand: ",self.brand)
+#         print("Price: ",self.Price)
+
+# s=Mobile()
+# s.display_mb()
+
+
+### Multiple Mobile Objects
+class Mobile():
+    def __init__(self,brand,price):
+        self.brand=brand
+        self.price=price
+
+    def display_mb(self):
+        print("Brand: ",self.brand)
+        print("Price: ",self.price)
+
+s1=Mobile("Samsung",20000)
+s1.display_mb()
+print("")
+
+s2=Mobile("Apple",10000)
+s2.display_mb()
+
+print(" ")
+
+class Dog():
+    def sound(self):
+        print("Dog barks")
+
+class Cat():
+    def sound(self):
+        print("Cat meows")
+
+d=Dog()
+d.sound()
+print(" ")
+
+c=Cat()
+c.sound()
+
+print(" ")
+
+
+##create three classes
+class Car():
     def start(self):
-        print("Bike Start")
+        print("car starts with a key")
+
+class Bike():
+    def start(self):
+        print("Bike starts with a button")
+
+class Scooter():
+    def start(self):
+        print("self-start")
 
 c=Car()
 c.start()
@@ -2711,110 +2997,135 @@ c.start()
 b=Bike()
 b.start()
 
+s=Scooter()
+s.start()
 
 
-###### Numpy ######
-import numpy
-arr=numpy.array([1,2,3,4,5,6])
-print(arr)
+#method overriding
+class Animal():
+    def sound(self):
+        print("Animal makes a sound")
 
-#2nd way
-import numpy as gk
-arr=gk.array([50,60,70,80])
-print(arr)
+class Dog(Animal):
+    def sound(self):
+        print("Dog barks")
 
-#print double of numbers in list using numpy
-import numpy as np
-arr=np.array([10,20,30,40])
-result=arr*2
+d=Dog()
+d.sound()
+
+print("")
+
+
+class Shape():
+    def area(self):
+        print("Calculating area")
+
+class Circle(Shape):
+    def area(self):
+        print("Area of Circle")
+
+class Rectangle(Shape):
+    def area(self):
+        print("Area of Rectangle")
+
+c=Circle()
+c.area()
+
+r=Rectangle()
+r.area()
+
+class Employee():
+    def work(self):
+        print("employee is working")
+
+class Developer(Employee):
+    def work(self):
+        print("Developer is writing code")
+
+class Designer(Employee):
+    def work(self):
+        print("Designer is creating designs")
+
+e=Employee()
+e.work()
+
+d=Developer()
+d.work()
+
+d1=Designer()
+d1.work()
+
+
+##operator overloading
+class Book():
+    def __init__(self,pages):
+        self.pages=pages
+
+    def __add__(self,other):
+        return self.pages+other.pages
+
+        
+b1=Book(100)
+b2=Book(200)
+
+result=b1+b2
 print(result)
 
 
-#without numpy simple array list
-numbers=[21,32,43,54,65]
-result=[]
-for number in numbers:
-    result=number*2
-    print(result)
+##operator overloading
+##__Sub__
+class Wallet():
+    def __init__(self,balance):
+        self.balance=balance
+
+    def __sub__(self,other):
+        return self.balance-other.balance
+
+w1=Wallet(5000)
+w2=Wallet(2000)
+
+result=w1-w2
+print(result)
+    
+
+#pallingrom
+num=int(input("Enter Any Number: "))
+rev=0
+temp=num
+
+while num>0:
+    rem=num%10
+    rev=rev*10+rem
+    num=num//10
+print("reverse no is: ",rev)
+
+if temp==rev:
+    print("number is pallindrom")
+else:
+    print("not pallindrom")
 
 
-#simple
-import numpy as np
-numbers=np.array([1,2,3,4,5])
-print(numbers)
-print(type(numbers))
+num=int(input("Enter any number: "))
+rev=0
+while num>0:
+    rem=num%10
+    rev=rev*10+rem
+    num=num//10
+print("Reverse Number is ",rev)
 
 
-#create a numpy array
-import numpy as np
-arr=np.array([5,10,15,20,25])
-print(arr)
-print(type(arr))
+#Armstrong number
+num=int(input("ENter any number: "))
+sum=0
+temp=num
 
-#create numpy arrays
-#1-D array
-import numpy as np
-arr=np.array([1,2,3,4,5])
-print(arr)
+while num>0:
+    rem=num%10
+    sum=sum+rem**3
+    num=num//10
+print("sum of number is: ",sum)
 
-#2-D array
-import numpy as np
-numbers=np.array([[1,2,3,4],
-                  [5,6,7,8]])
-
-print(numbers)
-
-#3-D array
-import numpy as np
-number=np.array([
-    [[1,2],
-     [3,4]],
-     [[5,6],
-      [7,8]]
-])
-print(number)
-print(number.ndim)
-
-
-#3-d array
-import numpy as np
-number=np.array([
-    [
-        [10,20],
-        [30,40]
-    ],
-    [
-        [50,60],
-        [70,80]
-    ]
-])
-
-print(number)
-print(number.ndim)
-
-#### 3-d array 
-import numpy as np
-arr=np.array([
-    [
-        [1,2,3],
-        [4,5,6]
-    ],
-    [
-        [7,8,9],
-        [10,11,12]
-    ]
-])
-
-print(arr)
-print(arr.ndim)
-
-
-##create array with 0 values
-#np.zeros()
-import numpy as np
-arr=np.zeros(6)
-print(arr)
-print(type(arr))
-print(arr.shape)
-print(arr.size)
-print(arr.dtype)
+if temp==sum:
+    print("This is Armstrong Number")
+else:
+    print("no armstrong")
