@@ -76,3 +76,57 @@ class Bike(Vehicle):
 b=Bike()
 b.start()
 b.ride()
+
+
+
+#multiple Inheritance
+class Camera:
+    def take_photo(self):
+        print("Taking Photo")
+
+class MusicPlayer:
+    def play_music(self):
+        print("Playing Music")
+
+class SmartPhone(Camera,MusicPlayer):
+    def camera(self):
+        print("click photo")
+
+s=SmartPhone()
+s.take_photo()
+s.play_music()
+s.camera()
+
+
+class Printer:
+    def print_document(self):
+        print("Printing Document")
+
+class Scannerd:
+    def scan_document(self):
+        print("Scanning document")
+
+class OfficeMachine(Printer,Scannerd):
+    pass
+o=OfficeMachine()
+o.print_document()
+o.scan_document()
+    
+
+#Multilevel Inheritance
+class grandfather:
+    def house(self):
+        print("Grandfather has House")
+
+class father(grandfather):
+    def car(self):
+        print("father has Car")
+
+class son(father):
+    def bike(self):
+        print("Son has bike")
+
+s=son()
+s.bike()
+s.house()
+s.car()
