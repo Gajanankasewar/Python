@@ -21,7 +21,7 @@ class Student:
 s1=Student("pravin",22)
 s2=Student("arjun",24)
 
-s1.about()
+s1.about()p
 s2.about()
 
 
