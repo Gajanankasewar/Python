@@ -224,3 +224,17 @@ elif any(char.isdigit() for char in password) and any(char.isalpha() for char in
 
 else:
     print("Strong Password")
+
+
+#Find Missing Number in a List
+
+numbers = [1, 2, 3, 5, 6, 7, 8]
+
+n = 8
+
+total = n * (n + 1) // 2
+actual_sum = sum(numbers)
+
+missing = total - actual_sum
+
+print("Missing number:", missing)
