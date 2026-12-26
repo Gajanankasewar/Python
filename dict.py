@@ -93,3 +93,34 @@ print(employee2["email"])
 
 employee3=employee2.copy()
 print(employee3)
+
+
+#get 
+student={ 
+    "name": "janni",
+    "age":22,
+    "course":"python"
+}
+
+print(student.get("name"))
+print(student.get("age"))
+
+
+#update
+student={
+    "name":"Rahul",
+    "age":24,
+
+}
+
+student.update({"name":"janni","age":25})
+print(student)
+
+employee={
+    "name":"Amit",
+    "salary":25000,
+    "department":"IT"
+}
+
+employee.update({"name":"janni","salary":50000,"department":"IT","city":"Pune"})
+print(employee)
