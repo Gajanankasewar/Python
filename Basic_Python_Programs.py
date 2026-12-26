@@ -182,3 +182,45 @@ d1 = Dog()
 
 d1.eat()
 d1.bark()
+
+
+#Anagram Checker
+
+str1 = input("Enter first string: ")
+str2 = input("Enter second string: ")
+
+if sorted(str1.lower()) == sorted(str2.lower()):
+    print("Strings are Anagrams")
+else:
+    print("Strings are not Anagrams")
+
+
+# remove duplicate elements from list
+
+numbers = [10, 20, 10, 30, 40, 20, 50]
+
+unique_numbers = []
+
+for num in numbers:
+    if num not in unique_numbers:
+        unique_numbers.append(num)
+
+print("Original List:", numbers)
+print("Without Duplicates:", unique_numbers)
+
+
+#Password Strength Checker
+
+password = input("Enter your password: ")
+
+if len(password) < 8:
+    print("Weak Password")
+
+elif password.isalnum() and password.isalpha():
+    print("Medium Password")
+
+elif any(char.isdigit() for char in password) and any(char.isalpha() for char in password):
+    print("Good Password")
+
+else:
+    print("Strong Password")
