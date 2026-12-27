@@ -1,0 +1,48 @@
+#even odd
+num=int(input("Enter Any Number: "))
+if(num%2==0):
+    print("Even Number")
+else:
+    print("Odd number")
+
+
+#swap two numbers using third variable
+num1=int(input("Enter First Numbers: "))
+num2=int(input("Enter Second Numbers "))
+
+print("Before swapping: ",num1)
+print("After swapping: ",num2)
+
+temp=num1
+num1=num2
+num2=temp
+
+print("After swapping num1: ",num1)
+print("After Swapping Num2", num2)
+
+
+#Swap two numbers without using third variable
+a=int(input("Enter first number: "))
+b=int(input("Enter second number: "))
+
+a=a+b
+b=a-b
+a=a-b
+print(a)
+print(b)
+
+
+
+#count the digits of this numbers 768547
+num=768547
+count=len(str(num))
+print(count)
+
+
+#count the digit without built-in function
+num=768547
+count=0
+while num>0:
+    num=num//10
+    count+=1
+print("The total Count: ",count)
