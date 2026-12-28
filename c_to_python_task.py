@@ -46,3 +46,13 @@ while num>0:
     num=num//10
     count+=1
 print("The total Count: ",count)
+
+
+#print the sum of digits of numbers 5874979
+number=5874979
+sum=0
+while number>0:
+    digit=number%10
+    sum=sum+digit
+    number=number//10
+print(sum)
