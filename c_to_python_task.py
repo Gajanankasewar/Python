@@ -56,3 +56,18 @@ while number>0:
     sum=sum+digit
     number=number//10
 print(sum)
+
+
+#Check the largest Numbe among three numbers
+n1=int(input("Eneter 1st number: "))
+n2=int(input("Enter 2nd Number: "))
+n3=int(input("Enter 3rd Number: "))
+
+if n1>n2 and n1>n3:
+    print("Greater Number is: ",n1)
+
+elif n2>n1 and n2>n3:
+    print("greater number is: ",n2)
+
+else:
+    print("greater number is: ",n3)
