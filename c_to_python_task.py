@@ -84,3 +84,10 @@ while count <= 10:
     a = b
     b = c
     count = count + 1
+
+
+number = 1
+
+while number <= 100:
+    print(number)
+    number = number + 2
