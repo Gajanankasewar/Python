@@ -104,13 +104,26 @@
 #     print("invalid input")
 
 
-#check whether a given character is an alphabet, digit, or special symbol
-ch=input("Enter any character: ")
-if ch.isalpha():
-    print("alphabet")
+# #check whether a given character is an alphabet, digit, or special symbol
+# ch=input("Enter any character: ")
+# if ch.isalpha():
+#     print("alphabet")
 
-elif ch.isdigit():
-    print("digit")
+# elif ch.isdigit():
+#     print("digit")
+
+# else:
+#     print("Special Symbol")
+
+
+#lower to upper and upper to lower
+ch=input("Enter any string: ")
+
+if ch.islower():
+    print(ch.upper())
+
+elif ch.upper():
+    print(ch.lower())
 
 else:
-    print("Special Symbol")
+    print("wrong input")
