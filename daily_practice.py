@@ -1032,10 +1032,26 @@ f.Farrari()
 
 
 
+#pallindrom Number
+num=int(input("Enter Any Number: "))
+temp=num
+rev=0
+while num>0:
+    rem=num%10
+    rev=rev*10+rem
+    num=num//10
+print("The Reveresed Number Is: ",rev)
 
-    
-    
-    
+if temp==rev:
+    print("Pallindrome number")
+
+else:
+    print("not pallindrome")
+
+
+
+
+
         
 
 
