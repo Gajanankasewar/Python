@@ -1069,4 +1069,27 @@ else:
 
         
 
+#match case for calculator operation
+n1 = int(input("Enter first number: "))
+n2 = int(input("Enter second number: "))
 
+op = input("Enter operator (+, -, *, /): ")
+
+match op:
+    case "+":
+        print("Addition:", n1 + n2)
+
+    case "-":
+        print("Subtraction:", n1 - n2)
+
+    case "*":
+        print("Multiplication:", n1 * n2)
+
+    case "/":
+        if n2 != 0:
+            print("Division:", n1 / n2)
+        else:
+            print("Cannot divide by zero")
+
+    case _:
+        print("Invalid operator")
