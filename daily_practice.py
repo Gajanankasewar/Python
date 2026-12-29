@@ -1050,7 +1050,22 @@ else:
 
 
 
+#Armstrong
+num=int(input("Enter any number: "))
+temp=num
+sum=0
 
+while num>0:
+    rem=num%10
+    sum=sum+rem**3
+    num=num//10
+
+print("Total sum is: ",sum)
+
+if temp==sum:
+    print("Armstrong Number: ")
+else:
+    print("Not Armtrong")
 
         
 
