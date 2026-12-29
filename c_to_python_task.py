@@ -73,21 +73,32 @@
 #     print("greater number is: ",n3)
 
 
-#Print 1 to 10 Fibonacci Series
-ia = 0
-b = 1
-count = 1
+# #Print 1 to 10 Fibonacci Series
+# a = 0
+# b = 1
+# count = 1
 
-while count <= 10:
-    print(a)
-    c = a + b
-    a = b
-    b = c
-    count = count + 1
+# while count <= 10:
+#     print(a)
+#     c = a + b
+#     a = b
+#     b = c
+#     count = count + 1
 
 
-number = 1
+# number = 1
 
-while number <= 100:
-    print(number)
-    number = number + 2
+# while number <= 100:
+#     print(number)
+#     number = number + 2
+
+
+
+#check wheather the given character in uppercase or lowercase
+ch=str(input("Enter any string: "))
+if ch.islower():
+    print("Given character is in Lowercase")
+elif ch.isupper():
+    print("Given character is in Uppercase")
+else:
+    print("invalid input")
