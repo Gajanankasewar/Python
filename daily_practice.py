@@ -1116,3 +1116,17 @@ match day:
         print("Sunday")
     case _:
         print("Invalid day")
+
+
+#check vowel or consonent
+ch = input("Enter an alphabet: ")
+
+match ch.lower():
+    case "a" | "e" | "i" | "o" | "u":
+        print("It is a vowel")
+
+    case _:
+        if ch.isalpha() and len(ch) == 1:
+            print("It is a consonant")
+        else:
+            print("Invalid input")
