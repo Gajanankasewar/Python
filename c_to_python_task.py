@@ -153,3 +153,10 @@ for i in range(10):
     c=a+b
     a=b
     b=c
+
+
+#Solid Square Pattern (4 × 4)
+for i in range(4):
+    for j in range(4):
+        print("*", end=" ")
+    print()

@@ -1173,3 +1173,11 @@ for i in range(10):
     a=b
     b=c
 
+
+#solid square program
+i=4
+j=4
+
+for i in range(4):
+    for j in range(4):
+        print("*")
