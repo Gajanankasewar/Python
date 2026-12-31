@@ -144,3 +144,12 @@ match season:
 
     case 4:
         print("invalid input")
+
+
+#Fibonaccii Series using for loop
+a=0
+b=1
+for i in range(10):
+    c=a+b
+    a=b
+    b=c
