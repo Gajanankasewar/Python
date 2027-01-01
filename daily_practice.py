@@ -1246,3 +1246,14 @@ if count == 2:
     print("Prime Number")
 else:
     print("Not a Prime Number")
+
+
+#sum of number
+num = int(input("Enter a number: "))
+
+sum = 0
+
+for i in range(1, num + 1):
+    sum = sum + i
+
+print("Sum is:", sum)
